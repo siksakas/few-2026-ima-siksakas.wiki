@@ -1,6 +1,14 @@
-During exploration this week, there were two websites which I found interesting. The first one was [superbad.com](superbad.com).
+During exploration this week, there were two websites which I found interesting.
 
 ***
-# superbad.com
 
-This site opened with an outline of Texas with a star, which then led to a page with a list to many other pages. Each page has a hidden link to another random one, many are interactive, and others are videos.
+# [superbad.com](superbad.com)
+
+This site opened with an outline of Texas with a star, which then led to a page with a list to many other pages. Each page has a hidden link to another random one, many are interactive, and others are videos. It was very random but I found it fun.
+
+
+***
+
+# [fauux.neocities.org](https://fauux.neocities.org/)
+
+I really loved the look of this website but I found it hard to look at for long. From [this](https://fauux.neocities.org/Love) page each click takes you to another piece of art.
