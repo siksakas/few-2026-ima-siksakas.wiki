@@ -1,0 +1,1 @@
+During exploration this week, I found three websites that I found interesting. The first one was [superbad.com](superbad.com).
