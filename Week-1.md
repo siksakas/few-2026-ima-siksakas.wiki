@@ -10,4 +10,4 @@ I really loved the look of this website but I found it hard to look at for long.
 
 # [cameronsworld.net](https://www.cameronsworld.net/)
 
-This one reminded me of older websites, and links to many others.
+This one reminded me of older websites, and had links to many others.
