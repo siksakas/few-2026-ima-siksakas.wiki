@@ -2,7 +2,7 @@
 During this week, I noticed how
 
 ### Website
-For my website this week
+[week4](https://github.com/siksakas/few-2026-ima-siksakas/tree/main/week4)
 
-### Interesting Website
+### Interesting Website I Found
 [Portfolio Site](https://kalokyeung.com/about)
