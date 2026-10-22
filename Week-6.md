@@ -1,0 +1,5 @@
+# Field Notes
+
+This week I started working on my final site based off of my proposal. After creating a mockup of the design I originally proposed I decided I didn't like it and experimented with different layouts. The first one removed the original ASCII display entirely and replaced it with a 3x3 grid of projects which each consisted of a video preview of a project which displayed information on the project when the mouse hovered over it. This ended up looking bad too, and I missed the look of the display, so I removed the top two rows putting back the original display and made the bottom one scroll through all the projects.
+
+I thought the navigation wasn't organized so I brought back the list on the left too, and made the display scroll to the corresponding project when the user clicked it.
