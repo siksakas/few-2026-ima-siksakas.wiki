@@ -3,6 +3,10 @@
  [live site](https://siksakas.github.io/cds/)
 [slides](https://docs.google.com/presentation/d/1GgUyfNtfogYWgNt4Lh9kNnVCFub-Pv8r3G1Q1BT-XJs/edit?usp=sharing)
 
+## Final Project
+
+Initially this started as a way smaller site which used the spotify API. I wanted to make a simple site that had a cooler way to display playlists from the user, showing each album cover through CD jewel cases. I felt like this was too simple, and I thought it'd be boring so I added a section where the user "dug" through album covers like one does in a physical store.
+
 
 ## What I Discovered About the Web as a Medium
 
