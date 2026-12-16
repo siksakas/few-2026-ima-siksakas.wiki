@@ -12,3 +12,7 @@ back button instead of the one I had made.
 ---
 
 ## How My Understanding of Design, Computation, and Interaction Changed
+
+I didn't understand much about how to position stuff how I wanted to before this class. Especially using flexbox, I got way more comfortable being able to style sites the way I envision in my head. I also think I see more possibilities of working with APIs, when I was looking for ones to use for my project I found there were many more free ones than I initially believed. I also learned a lot about interactions on my sites. I think I learned to make interactions feel more responsive, making the consequences of the users actions more clear.
+
+---
