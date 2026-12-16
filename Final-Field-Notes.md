@@ -19,7 +19,7 @@ I didn't understand much about how to position stuff how I wanted to before this
 
 ## What surprised you? 
 
-What surprised me was that the biggest challenge was never writing code but actually designing the interactions on the site, and planning it out. Sometimes I had a vague idea of what I wanted the experience to be or what I wanted to show but struggled with how to actually do it in practice.
+What surprised me was that the biggest challenge was never writing code but actually designing the interactions on the site, and planning it out. Sometimes I had a vague idea of what I wanted the experience to be or what I wanted to show but struggled with how to actually do it in practice. For example for the final I wanted people to be able to share their music tastes in a new way, but I wasn't sure how to make it unique, how to make the experience different from what was already out there.
 
 ## What possibilities have opened up that you would like to continue exploring?
 
