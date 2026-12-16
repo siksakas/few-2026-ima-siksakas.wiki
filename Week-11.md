@@ -1,1 +1,3 @@
-.
+## Data experiment
+
+The shelf I created is made up of entries fetched from the Spotify API. I sorted the entries first by the name of the artist, with an option to switch it to being based on the name of the song. I didn't choose to emphasize any specific artist or song, thats something that i would want to leave up to the user to do themselves. I was absent for in person class, so I am not sure what others would've noticed that I wouldn't have.
