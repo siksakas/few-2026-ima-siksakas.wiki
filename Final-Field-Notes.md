@@ -5,7 +5,7 @@
 
 ## Final Project
 
-Initially this started as a way smaller site which used the spotify API. I wanted to make a simple site that had a cooler way to display playlists from the user, showing each album cover through CD jewel cases. I felt like this was too simple, and I thought it'd be boring so I added a section where the user "dug" through album covers like one does in a physical store.
+Initially this started as a way smaller site which used the spotify API. I wanted to make a simple site that had a cooler way to display playlists from the user, showing each album cover through CD jewel cases. I felt like this was too simple, and I thought it'd be boring so I added a section where the user "dug" through album covers like one does in a physical store. At this point I wanted a preview of each song that could play smoothly, and at this point I also switched to the itunes api because of it. After this I found some THREE.js projects online which gave me the idea to have the cd covers on a 3D shelf. I took 3D in the browser previously so i was comfortable working with it too. This led me to change the premise of the project to being the same experience when visitors come into my home and check out my shelf. Each shelf holds things unique to each person, it tells you a lot about them and now I could recreate that experience online.
 
 
 ## What I Discovered About the Web as a Medium
